@@ -1,15 +1,15 @@
 # Written by app/tools/make_cask.py in merlijntishauser/homelab-ops for
-# v0.4.28. Do not edit by hand: cut a release there and run it again.
+# v0.4.29. Do not edit by hand: cut a release there and run it again.
 cask "homelab-manager" do
-  version "0.4.28"
-  sha256 "05bfd150d801734c12c75788cd1a6f74b137e226b63200fe193c90313a11e5ef"
+  version "0.4.29"
+  sha256 "1c8339bf528acfcf8d28d01d6022284d551730423dbb7c06907f3a72c04e54a1"
 
   # The source repo is private: the asset is fetched through the GitHub API
   # with the token Homebrew already knows (HOMEBREW_GITHUB_API_TOKEN, a token
   # with read access to the repo, for example the one `gh auth token` prints).
   # The API ignores the version parameter; it is there because Homebrew's
   # audit wants a URL with the version in it, or no checksum at all.
-  url "https://api.github.com/repos/merlijntishauser/homelab-ops/releases/assets/802082634?version=#{version}",
+  url "https://api.github.com/repos/merlijntishauser/homelab-ops/releases/assets/808459334?version=#{version}",
       header: [
         "Accept: application/octet-stream",
         "Authorization: Bearer #{ENV.fetch("HOMEBREW_GITHUB_API_TOKEN", "")}",
