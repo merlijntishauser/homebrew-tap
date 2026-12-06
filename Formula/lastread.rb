@@ -5,17 +5,10 @@ class Lastread < Formula
 
   desc "Reading progress from a stock Kobo e-reader to Hardcover"
   homepage "https://github.com/merlijntishauser/lastread"
-  url "https://files.pythonhosted.org/packages/a2/b3/2237e4446c070b1d735a506196a2ac270a171a2bc2d933ea3563e6abdbb8/lastread-0.33.0.tar.gz"
-  sha256 "9fc5ea2cf3b23ecbfc15a4a2d2697d27899d464642523427307624f2680588f5"
+  url "https://files.pythonhosted.org/packages/17/f9/fcb3a5dd053c4ed96f337b62a8ba23625f1454f40834657a1dbcb79c31d1/lastread-0.33.1.tar.gz"
+  sha256 "c2bca375c706992847e5c8f4d0af8db15591292d9056232a9311539d23eba6e7"
   license "MIT"
   head "https://github.com/merlijntishauser/lastread.git", branch: "main"
-
-  bottle do
-    root_url "https://github.com/merlijntishauser/homebrew-tap/releases/download/lastread-0.33.0"
-    rebuild 1
-    sha256 cellar: :any, arm64_tahoe:   "67f69fe6d4c4fc9705c81789086ce0cff57ec5469bb2b3c0dcf21ab06dbe5a78"
-    sha256 cellar: :any, arm64_sequoia: "5a4f41f7549526affbc0091b90de1f98190217e5fa614a0c361533787c6ef739"
-  end
 
   # pydantic-core and cryptography are written in Rust; cryptography links
   # against OpenSSL, PyYAML against libyaml, cffi against libffi.
