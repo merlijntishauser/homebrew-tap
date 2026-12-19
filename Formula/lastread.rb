@@ -10,6 +10,13 @@ class Lastread < Formula
   license "MIT"
   head "https://github.com/merlijntishauser/lastread.git", branch: "main"
 
+  bottle do
+    root_url "https://github.com/merlijntishauser/homebrew-tap/releases/download/lastread-0.35.0"
+    rebuild 1
+    sha256 cellar: :any, arm64_tahoe:   "1bf07bb6864ddb395d37652b11dba003658328b1c241a58f325538708b041aa8"
+    sha256 cellar: :any, arm64_sequoia: "7397f9c6e9ca15d39c08b6d18ab39ba4aa4bcce35f55df8392535842f350fcd7"
+  end
+
   # pydantic-core and cryptography are written in Rust; cryptography links
   # against OpenSSL, PyYAML against libyaml, cffi against libffi.
   depends_on "pkgconf" => :build
