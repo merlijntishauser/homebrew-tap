@@ -5,17 +5,10 @@ class Lastread < Formula
 
   desc "Reading progress from a stock Kobo e-reader to Hardcover"
   homepage "https://github.com/merlijntishauser/lastread"
-  url "https://files.pythonhosted.org/packages/6c/81/bdd52dc168914a3c6f35fd6e83b2d61a13d4a6ce8d0b4a725e11bb265648/lastread-0.34.0.tar.gz"
-  sha256 "2f11a5d51a6dde4b8de374d1601745311cb1dca63b527db97b9b148f33233eeb"
+  url "https://files.pythonhosted.org/packages/dc/4a/7557929bc047e8dac06663312d9f17b25e4eca1f471b8aa19dc1dc2cccbc/lastread-0.35.0.tar.gz"
+  sha256 "16db48f73f8c7a93f3423a07a92272766be85d9fd768bec654349ef1a1bca4b8"
   license "MIT"
   head "https://github.com/merlijntishauser/lastread.git", branch: "main"
-
-  bottle do
-    root_url "https://github.com/merlijntishauser/homebrew-tap/releases/download/lastread-0.34.0"
-    rebuild 1
-    sha256 cellar: :any, arm64_tahoe:   "c62bbda89c3c12ec2d72179ed7cca5f9a3b722e2f441962d333645d16df58f1b"
-    sha256 cellar: :any, arm64_sequoia: "48c38e6e666e76d4c68de03002993c835be8f523ccaa20e62d7baa5a54fd72dd"
-  end
 
   # pydantic-core and cryptography are written in Rust; cryptography links
   # against OpenSSL, PyYAML against libyaml, cffi against libffi.
